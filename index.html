@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Draw Flowers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="vignette"></div>
+    <canvas id="bg-canvas"></canvas>
+    <canvas id="flower-canvas"></canvas>
+    
+    <div class="ui-container">
+        <!-- Top Left -->
+        <div class="badge counter-badge glass">
+            <span id="flower-count">0</span> Flowers
+        </div>
+
+        <!-- Top Center -->
+        <header class="header glass">
+            <h1>Draw Flowers</h1>
+            <p>Tap anywhere and watch flowers bloom</p>
+        </header>
+
+        <!-- Top Right -->
+        <div class="controls-top-right">
+            <button id="sound-btn" class="icon-btn glass muted" aria-label="Toggle Sound">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+            </button>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="bottom-bar glass">
+            <div class="hint-card">Add 10 flowers for a special surprise ✨</div>
+            <div class="bottom-controls">
+                <button id="particles-btn" class="text-btn active">Particles: ON</button>
+                <button id="wind-btn" class="text-btn active">Wind: ON</button>
+                <button id="clear-btn" class="text-btn danger">Clear Garden</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
